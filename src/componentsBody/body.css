@@ -1,0 +1,82 @@
+/* Contenedor principal: organiza las tarjetas en fila y las centra */
+.body-container-card {
+    display: flex;
+    flex-wrap: wrap;
+    /* Permite que las tarjetas pasen a la siguiente línea */
+    justify-content: center;
+    /* Centra las tarjetas horizontalmente */
+    gap: 50px;
+    /* Espacio entre tarjetas */
+    padding: 20px;
+    margin-bottom: 60px;
+    margin-top: 190px;
+    position: relative;
+    top: 65px;
+}
+
+/* Estilo de cada tarjeta individual */
+.body-card {
+    background-color: #4b4b4b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    /* Ancho fijo para consistencia */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    word-wrap: break-word;
+}
+
+.user-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.body-card p,
+h2 {
+    word-break: break-all;
+    /* Rompe palabras en cualquier carácter */
+    white-space: normal;
+    /* Permite saltos de línea */
+}
+
+/* Botón con flex para alinear ícono + texto */
+.btn-Delete {
+    border-radius: 15px;
+    background: rgb(248, 48, 48);
+    border: rgba(73, 0, 0, 0.692) 3px solid;
+    box-shadow: 0 0 17px 0 red;
+    display: flex;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 5px 15px;
+    margin: 0 auto;
+    /* Centra el botón en la tarjeta */
+
+}
+
+    .txt-Delete {
+        color: rgb(102, 0, 0);
+        display: none;
+    }
+
+    svg {
+        stroke: rgb(90, 0, 0);
+    }
+
+.btn-Delete:hover .txt-Delete {
+    display: block;
+}
+
+/* Ajustes para el SVG */
+.icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    /* Evita que el ícono se encoja */
+}

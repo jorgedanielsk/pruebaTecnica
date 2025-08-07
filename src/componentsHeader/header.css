@@ -1,0 +1,37 @@
+
+.header-container{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.header-container-buttons{
+    position: absolute;
+    right: 0;
+    /* Cambiar posicion de ambos botnes simultaneamente */
+    margin-top: 15px;
+    margin-right: 15px;
+}
+
+.header-container-buttons button{
+    background: #cfc315;
+    color: #000000;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    cursor: pointer;
+    /* Entre botones */
+    margin-left: 15px;
+}
+
+.img-fondo{
+    /* Cambiar posicionamiento de la imagen */
+    margin-top: 120px;
+    width: 80%;
+    height: 500px;
+    pointer-events: none;
+    border: none;
+    border-radius: 3%;
+}
+
